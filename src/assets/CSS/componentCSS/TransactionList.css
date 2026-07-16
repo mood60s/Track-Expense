@@ -1,0 +1,45 @@
+@import 'variablesAndReset.css';
+@scope (.table-list) {
+  :scope {
+    overflow: auto;
+  }
+  table {
+    width: 100%;
+    border-spacing: 0px;
+    text-align: center;
+    box-shadow: 2px 2px #0000002e;
+    thead {
+      th {
+        border-bottom: 1px solid #000;
+        text-shadow: -2px 2px #000;
+      }
+    }
+    td,
+    th {
+      padding: 10px;
+    }
+    tbody {
+      tr {
+        opacity: 0;
+        animation: move 0.8s linear forwards;
+        &:hover {
+          background-color: #000;
+        }
+        td {
+          border: 1px solid #000;
+          transition:
+            0.3s background linear,
+            opacity 0.8s linear;
+        }
+      }
+    }
+  }
+  @keyframes move {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+}

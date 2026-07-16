@@ -1,0 +1,61 @@
+@import 'variablesAndReset.css';
+
+@scope (.login) {
+  :scope {
+    display: flex;
+    justify-content: center;
+    padding: 100px 0;
+  }
+  form {
+    background-color: #1d2628f1;
+    padding: 15px;
+    border-radius: 10px;
+    width: 350px;
+  }
+  .user-name,
+  .password {
+    position: relative;
+    label {
+      position: absolute;
+      left: 0;
+      top: -10px;
+      transition: 0.3s;
+    }
+  }
+  .my-input {
+    padding: 10px;
+    outline: none;
+    background-color: var(--four-color);
+    color: black;
+    border: transparent;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 100%;
+    transition: 0.2s;
+    border-radius: 10px;
+  }
+  .my-input:focus + label {
+    opacity: 0;
+  }
+  .my-input:focus {
+    background-color: var(--main-color);
+  }
+  .submit {
+    text-align: center;
+    input {
+      background: var(--main-color);
+      color: var(--third-color);
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      height: 44px;
+      width: 100px;
+      transition: 0.3s;
+      &:hover {
+        letter-spacing: 0.1px;
+         background: #ffb347;
+         transform: scale(1.01) rotate(10deg) ;
+      }
+    }
+  }
+}
